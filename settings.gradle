@@ -1,0 +1,4 @@
+rootProject.name = 'api_gateway'
+include 'order_service'
+include 'user_service'
+
